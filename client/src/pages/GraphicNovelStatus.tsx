@@ -60,8 +60,8 @@ const PARTS: Part[] = [
     novels: [
       // GN #7: through Artwork done, Artwork Revisions active
       { number: 7, stageStatuses: ["done","done","done","done","active","pending"], novelStatus: "in-progress" },
-      // GN #8: Storyboarding complete, Artwork active
-      { number: 8, stageStatuses: ["done","done","done","active","pending","pending"], novelStatus: "in-progress" },
+      // GN #8: through Artwork done, Artwork Revisions active
+      { number: 8, stageStatuses: ["done","done","done","done","active","pending"], novelStatus: "in-progress" },
       // GN #9-10: through Writing done, Storyboarding active
       { number: 9, stageStatuses: ["done","done","active","pending","pending","pending"], novelStatus: "in-progress" },
       { number: 10, stageStatuses: ["done","done","active","pending","pending","pending"], novelStatus: "in-progress" },
